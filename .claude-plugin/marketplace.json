@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "skills",
+      "name": "ibelick-skills",
       "source": "./",
       "description": "Making things with agents."
     }
